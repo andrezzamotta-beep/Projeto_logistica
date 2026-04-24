@@ -1,0 +1,179 @@
+{
+  "mensal": [
+    {
+      "mes": "2025-01",
+      "faturamento": 1608569.0,
+      "despesa_frete": 32954.44,
+      "percentual_frete": 2.0487,
+      "frete_sobre_faturamento": 32954.44,
+      "pedidos_entregues": 268,
+      "recebimento_caixas": 220,
+      "inclusao_servicos": 504,
+      "notas_faturadas": 254
+    },
+    {
+      "mes": "2025-02",
+      "faturamento": 1719004.0,
+      "despesa_frete": 35835.35,
+      "percentual_frete": 2.0847,
+      "frete_sobre_faturamento": 35835.35,
+      "pedidos_entregues": 301,
+      "recebimento_caixas": 195,
+      "inclusao_servicos": 609,
+      "notas_faturadas": 223
+    },
+    {
+      "mes": "2025-03",
+      "faturamento": 2554656.0,
+      "despesa_frete": 53786.16,
+      "percentual_frete": 2.1054,
+      "frete_sobre_faturamento": 53786.16,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 278,
+      "inclusao_servicos": 687,
+      "notas_faturadas": 593
+    },
+    {
+      "mes": "2025-04",
+      "faturamento": 0.0,
+      "despesa_frete": 0.0,
+      "percentual_frete": 0.0,
+      "frete_sobre_faturamento": 0.0,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 0,
+      "inclusao_servicos": 0,
+      "notas_faturadas": 0
+    },
+    {
+      "mes": "2025-05",
+      "faturamento": 0.0,
+      "despesa_frete": 0.0,
+      "percentual_frete": 0.0,
+      "frete_sobre_faturamento": 0.0,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 0,
+      "inclusao_servicos": 0,
+      "notas_faturadas": 0
+    },
+    {
+      "mes": "2025-06",
+      "faturamento": 0.0,
+      "despesa_frete": 0.0,
+      "percentual_frete": 0.0,
+      "frete_sobre_faturamento": 0.0,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 0,
+      "inclusao_servicos": 0,
+      "notas_faturadas": 0
+    },
+    {
+      "mes": "2025-07",
+      "faturamento": 0.0,
+      "despesa_frete": 0.0,
+      "percentual_frete": 0.0,
+      "frete_sobre_faturamento": 0.0,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 0,
+      "inclusao_servicos": 0,
+      "notas_faturadas": 0
+    },
+    {
+      "mes": "2025-08",
+      "faturamento": 0.0,
+      "despesa_frete": 0.0,
+      "percentual_frete": 0.0,
+      "frete_sobre_faturamento": 0.0,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 0,
+      "inclusao_servicos": 0,
+      "notas_faturadas": 0
+    },
+    {
+      "mes": "2025-09",
+      "faturamento": 0.0,
+      "despesa_frete": 0.0,
+      "percentual_frete": 0.0,
+      "frete_sobre_faturamento": 0.0,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 0,
+      "inclusao_servicos": 0,
+      "notas_faturadas": 0
+    },
+    {
+      "mes": "2025-10",
+      "faturamento": 0.0,
+      "despesa_frete": 0.0,
+      "percentual_frete": 0.0,
+      "frete_sobre_faturamento": 0.0,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 0,
+      "inclusao_servicos": 0,
+      "notas_faturadas": 0
+    },
+    {
+      "mes": "2025-11",
+      "faturamento": 0.0,
+      "despesa_frete": 0.0,
+      "percentual_frete": 0.0,
+      "frete_sobre_faturamento": 0.0,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 0,
+      "inclusao_servicos": 0,
+      "notas_faturadas": 0
+    },
+    {
+      "mes": "2025-12",
+      "faturamento": 0.0,
+      "despesa_frete": 0.0,
+      "percentual_frete": 0.0,
+      "frete_sobre_faturamento": 0.0,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 0,
+      "inclusao_servicos": 0,
+      "notas_faturadas": 0
+    }
+  ],
+  "mensal_com_dados": [
+    {
+      "mes": "2025-01",
+      "faturamento": 1608569.0,
+      "despesa_frete": 32954.44,
+      "percentual_frete": 2.0487,
+      "frete_sobre_faturamento": 32954.44,
+      "pedidos_entregues": 268,
+      "recebimento_caixas": 220,
+      "inclusao_servicos": 504,
+      "notas_faturadas": 254
+    },
+    {
+      "mes": "2025-02",
+      "faturamento": 1719004.0,
+      "despesa_frete": 35835.35,
+      "percentual_frete": 2.0847,
+      "frete_sobre_faturamento": 35835.35,
+      "pedidos_entregues": 301,
+      "recebimento_caixas": 195,
+      "inclusao_servicos": 609,
+      "notas_faturadas": 223
+    },
+    {
+      "mes": "2025-03",
+      "faturamento": 2554656.0,
+      "despesa_frete": 53786.16,
+      "percentual_frete": 2.1054,
+      "frete_sobre_faturamento": 53786.16,
+      "pedidos_entregues": 0,
+      "recebimento_caixas": 278,
+      "inclusao_servicos": 687,
+      "notas_faturadas": 593
+    }
+  ],
+  "meta": {
+    "total_meses": 12,
+    "meses_preenchidos": 3,
+    "meses_futuros": 9,
+    "fonte": "Gerenciamento de Frete.xlsx",
+    "aba": "Controle Operacional",
+    "ano_referencia": 2025
+  }
+}

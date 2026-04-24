@@ -1,0 +1,77 @@
+{
+  "status": "success",
+  "columns": [
+    "Mensal",
+    "Faturamento",
+    "Despesa c/Frete",
+    "% e Frete Sob Faturamento",
+    "Pedidos Entregues",
+    "Recebimento (Caixas)",
+    "Inclusão de Serviços (Itens)",
+    "Quantidade de Notas Faturadas",
+    "Qualidade Itens Testados",
+    "Qualidade Itens C/Defeito"
+  ],
+  "sample": [
+    {
+      "Mensal": "JANEIRO",
+      "Faturamento": 1608569,
+      "Despesa c/Frete": 32954.44,
+      "% e Frete Sob Faturamento": 0.02048680535308091,
+      "Pedidos Entregues": 268,
+      "Recebimento (Caixas)": 220,
+      "Inclusão de Serviços (Itens)": 504,
+      "Quantidade de Notas Faturadas": 254,
+      "Qualidade Itens Testados": 544,
+      "Qualidade Itens C/Defeito": 25
+    },
+    {
+      "Mensal": "FEVEREIRO",
+      "Faturamento": 1719004,
+      "Despesa c/Frete": 35835.35,
+      "% e Frete Sob Faturamento": 0.020846577436701718,
+      "Pedidos Entregues": 301,
+      "Recebimento (Caixas)": 195,
+      "Inclusão de Serviços (Itens)": 609,
+      "Quantidade de Notas Faturadas": 223,
+      "Qualidade Itens Testados": 834,
+      "Qualidade Itens C/Defeito": 1
+    },
+    {
+      "Mensal": "MARÇO",
+      "Faturamento": 2554656,
+      "Despesa c/Frete": 53786.159999999996,
+      "% e Frete Sob Faturamento": 0.021054169328473187,
+      "Pedidos Entregues": "-",
+      "Recebimento (Caixas)": 278,
+      "Inclusão de Serviços (Itens)": 687,
+      "Quantidade de Notas Faturadas": 593,
+      "Qualidade Itens Testados": "-",
+      "Qualidade Itens C/Defeito": "-"
+    },
+    {
+      "Mensal": "ABRIL",
+      "Faturamento": 0,
+      "Despesa c/Frete": 0.0,
+      "% e Frete Sob Faturamento": "-",
+      "Pedidos Entregues": "-",
+      "Recebimento (Caixas)": "-",
+      "Inclusão de Serviços (Itens)": "-",
+      "Quantidade de Notas Faturadas": "-",
+      "Qualidade Itens Testados": "-",
+      "Qualidade Itens C/Defeito": "-"
+    },
+    {
+      "Mensal": "MAIO",
+      "Faturamento": 0,
+      "Despesa c/Frete": 0.0,
+      "% e Frete Sob Faturamento": "-",
+      "Pedidos Entregues": "-",
+      "Recebimento (Caixas)": "-",
+      "Inclusão de Serviços (Itens)": "-",
+      "Quantidade de Notas Faturadas": "-",
+      "Qualidade Itens Testados": "-",
+      "Qualidade Itens C/Defeito": "-"
+    }
+  ]
+}

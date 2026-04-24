@@ -1,0 +1,857 @@
+[
+  {
+    "linha": 0,
+    "dados": [
+      "Mensal",
+      "Faturamento",
+      "Despesa c/Frete",
+      "% e Frete Sob Faturamento",
+      "Pedidos Entregues",
+      "Recebimento (Caixas)",
+      "Inclusão de Serviços (Itens)",
+      "Quantidade de Notas Faturadas",
+      "Qualidade Itens Testados",
+      "Qualidade Itens C/Defeito"
+    ]
+  },
+  {
+    "linha": 1,
+    "dados": [
+      "JANEIRO",
+      "1608569",
+      "32954.44",
+      "0.02048680535308091",
+      "268",
+      "220",
+      "504",
+      "254",
+      "544",
+      "25"
+    ]
+  },
+  {
+    "linha": 2,
+    "dados": [
+      "FEVEREIRO",
+      "1719004",
+      "35835.35",
+      "0.020846577436701718",
+      "301",
+      "195",
+      "609",
+      "223",
+      "834",
+      "1"
+    ]
+  },
+  {
+    "linha": 3,
+    "dados": [
+      "MARÇO",
+      "2554656",
+      "53786.159999999996",
+      "0.021054169328473187",
+      "-",
+      "278",
+      "687",
+      "593",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 4,
+    "dados": [
+      "ABRIL",
+      "0",
+      "0",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 5,
+    "dados": [
+      "MAIO",
+      "0",
+      "0",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 6,
+    "dados": [
+      "JUNHO",
+      "0",
+      "0",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 7,
+    "dados": [
+      "JULHO",
+      "0",
+      "0",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 8,
+    "dados": [
+      "AGOSTO",
+      "0",
+      "0",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 9,
+    "dados": [
+      "SETEMBRO",
+      "0",
+      "0",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 10,
+    "dados": [
+      "OUTUBRO",
+      "0",
+      "0",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 11,
+    "dados": [
+      "NOVEMBRO",
+      "0",
+      "0",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 12,
+    "dados": [
+      "DEZEMBRO",
+      "0",
+      "0",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+    ]
+  },
+  {
+    "linha": 13,
+    "dados": [
+      "TOTAL",
+      "5882229",
+      "122575.95000000001",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 14,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 15,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 16,
+    "dados": [
+      "DESPESA POR CATEGORIA",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 17,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 18,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 19,
+    "dados": [
+      "MESES",
+      "SERVIÇO",
+      "VALOR COBRADO DE SERVIÇO",
+      "VENDA",
+      "VALOR COBRADO DE VENDA",
+      "LOCAÇÃO",
+      "VALOR COBRADO DE LOCAÇÃO",
+      "EXPORTAÇÃO",
+      "VALOR COBRADO DE EXPORTAÇÃO",
+      "PRÓPRIO"
+    ]
+  },
+  {
+    "linha": 20,
+    "dados": [
+      "JANEIRO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 21,
+    "dados": [
+      "FEVEREIRO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 22,
+    "dados": [
+      "MARÇO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 23,
+    "dados": [
+      "ABRIL",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 24,
+    "dados": [
+      "MAIO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 25,
+    "dados": [
+      "JUNHO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 26,
+    "dados": [
+      "JULHO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 27,
+    "dados": [
+      "AGOSTO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 28,
+    "dados": [
+      "SETEMBRO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 29,
+    "dados": [
+      "OUTUBRO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 30,
+    "dados": [
+      "NOVEMBRO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 31,
+    "dados": [
+      "DEZEMBRO",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "linha": 32,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 33,
+    "dados": [
+      "DESEMPENHO ANUAL DE REDUÇÃO DE CUSTOS",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 34,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 35,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 36,
+    "dados": [
+      "ANO/SEMESTRE",
+      "ANO 2023X2024X2025",
+      "VALOR ANUAL",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 37,
+    "dados": [
+      "2023/1",
+      "333428.37",
+      "675752.1699999999",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 38,
+    "dados": [
+      "2023/2",
+      "342323.8",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 39,
+    "dados": [
+      "2024/1",
+      "332743.37",
+      "671640",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 40,
+    "dados": [
+      "2024/2",
+      "338896.63",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 41,
+    "dados": [
+      "2025/1",
+      "276887.28",
+      "578313.52",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 42,
+    "dados": [
+      "2025/2",
+      "301426.24",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 43,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 44,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 45,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 46,
+    "dados": [
+      "INFORMATIVO DE FATURAMENTO ANUAL",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 47,
+    "dados": [
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 48,
+    "dados": [
+      "ANO BASE",
+      "FATURAMENTO",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 49,
+    "dados": [
+      "2018-07-10 00:00:00",
+      "12072060.9",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 50,
+    "dados": [
+      "2019-07-10 00:00:00",
+      "15824969.08",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 51,
+    "dados": [
+      "2020-07-10 00:00:00",
+      "6781992.64",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 52,
+    "dados": [
+      "2021-07-10 00:00:00",
+      "15794465.33",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 53,
+    "dados": [
+      "2022-07-10 00:00:00",
+      "19995084.54",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 54,
+    "dados": [
+      "2023-07-10 00:00:00",
+      "20696985.57",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 55,
+    "dados": [
+      "2024-07-11 00:00:00",
+      "24768310.55",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  },
+  {
+    "linha": 56,
+    "dados": [
+      "2025-07-12 00:00:00",
+      "26535545.35",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan",
+      "nan"
+    ]
+  }
+]
