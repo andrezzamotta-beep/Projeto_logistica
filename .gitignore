@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Environment Variables (CRITICAL: Do not commit sensitive data)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Backend Data
+backend/data/
+
+# Frontend / Node
+node_modules/
+dist/
+build/
+.npm
+.yarn
+.pnp.*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific root files (Data files and temporary scripts)
+*.xlsx
+*.xls
+# If you want to version control specific JSON files, you can uncomment them or add exceptions
+# *.json
+# !package.json
+# !package-lock.json
+# !tsconfig.json
+# !tsconfig.node.json
